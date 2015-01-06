@@ -11,10 +11,22 @@ When the first part is done, the second element to be added is a pop-up descript
 A nice add-on to the second part would be to also display the prices of fairtrade chocolate bars and the price received for fair trade cocoa beans. However, those numbers are hard to asses.
 
 Finally, the countries can be colored according to how much they import(blue) and/or export(red). This would be done using two color scales: dark red-light red and dark blue-light blue. The scales would have five steps, dividing the data along the median and quartiles. Countries which both import and export would be hatched in two colors. The data is the same as in the first part, and is given in Tonne per year. However, in the visualisation Tonne per capita per year will be displayed, so the numbers have to be divided by the population for every country. 
+
+If by some mircale there is still time, a timeline can be added at the bottom of the visualisation, to scroll between the years 2000 to 2011.
  
 ![Sketch of the visualisation.](https://github.com/Alixdo/chocofair/blob/master/Sketch1.png)
 
 ## Separate parts of the programming
+main.html contains the skeleton of the website, style.css the formating. The amount of data is very big, and are thus saved in the main directory as different csv files. They are imported into scrit.js, in which the world map is build using d3 and one of its modules: d3 geo. d3 geo requires a topo json format map. An option for the world map to be used is http://techslides.com/demos/d3/d3-worldmap-boilerplate.html. Most country names on the map match with the data country names, however not all, and some adjustements will have to be done by hand. Moreover, unnecessary data needs to be filtered out using python.
+
+## Potential Problems
+Two big potential problems come to mind: the first one is that the data is not available for all countries. If a small number of countries don't have data on im- and export, this could be overlooked. If, however, many countries did not give their im- and export numbers of chocolate products and cocoa beans, the solution would be to look elsewhere for the data.
+
+The second big problem will probably have something to do with zooming in and out of the map. The arrows have to stay proportional and on the right countries. This can be achieved by reading documentation and looking for examples where arrows between countries have already been visualised. 
+
+## Similar visualisations
+A very similar concept, altough this one is in 3D and pertains to military trade, is http://nisatapps.prio.org/armsglobe/. 
+
 
 
 
