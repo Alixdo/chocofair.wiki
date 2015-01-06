@@ -25,7 +25,12 @@ Two big potential problems come to mind: the first one is that the data is not a
 The second big problem will probably have something to do with zooming in and out of the map. The arrows have to stay proportional and on the right countries. This can be achieved by reading documentation and looking for examples where arrows between countries have already been visualised. 
 
 ## Similar visualisations
-A very similar concept, altough this one is in 3D and pertains to military trade, is http://nisatapps.prio.org/armsglobe/. 
+A very similar concept, altough this one is in 3D and pertains to military trade, is http://nisatapps.prio.org/armsglobe/. Unluckily, the code is probably too complex to really be of any help. However, the idea of beeing able to select all commodities and represent them with a different shade is a good idea.. 
+
+Many inspirational examples for the visualisations of the arrows can be found at http://www.vox.com/2014/8/26/6063749/38-maps-that-explain-the-global-economy/. See for instance the images below. 
+
+![] (http://cdn0.vox-cdn.com/uploads/chorus_asset/file/664080/oil_map.0.png)
+![] (http://cdn3.vox-cdn.com/uploads/chorus_asset/file/663148/Screen_Shot_2014-08-19_at_10.58.57_AM.0.png)
 
 
 
