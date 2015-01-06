@@ -1,9 +1,7 @@
 # Chocofair visualisation
 A visualisation of import and export of cocoa beans and chocolate bars worldwide
-
-## Problem Description
-
+## Problem Description  
 Most cocoa famers and their families have to survive on less than 1 euro per person per day. This leads to substandard living condition, child labor and, as shown in video, most of them probably have never seen a chocolate bar in their life, let alone bought it. Fairtrade programs try to ameliorate the economic situation of cocoa farmers by offering a fairer price for cocoa. This, however, often leads to a rise of chocolate bars price. Since chocolate buyers in the West and elsewhere often don't know where the cocoa they are buying comes from, they are not inclined to pay more. Since the production of chocolate bars is a complicated process, involving different core products like cocoa butter, cocoa powder and sugar, it is difficult to show the impact of all its production steps and trades on the final price. In this visualisation, the import and export of the core raw material and product are visualised: cocoa beans and chocolate bars. 
+## Visualisation and data  
 
-## Visualisation and data
 
