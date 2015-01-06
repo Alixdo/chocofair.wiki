@@ -6,4 +6,7 @@ Most cocoa famers and their families have to survive on less than 1 euro per per
 The different parts of the visualisation are described below, as well as the data used in every one of them. First, the primary part of the visualisation is described, which will be finished at the end of this project in any case. It consists of an interactive world map, with two checkboxes on the side (see Sketch).  
 
 
+![](https://github.com/Alixdo/chocofair/blob/master/Sketch1.odg)
+
+
 
