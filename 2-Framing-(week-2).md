@@ -2,10 +2,7 @@
 The backbone of the site is the main.html document. This is were the main divs are created and where all the modules and other self-made code is loaded. The formatting is done in style.css. The map is created using javascript in map_script.js and the other javascript code is written in script.js. 
 
 ## Frameworks 
-html
-css
-D3
-topojson
+html, css, D3, topojson
 
 ## Datasets
 All data is taken from FAOSTAT and are per country worldwide, for all the countries for which the data is available in FAOSTAT.
