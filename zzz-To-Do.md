@@ -5,6 +5,9 @@
 
 * algemene info land on the side
 
+* Title better visible/more attention to it
+* Data / population
+
 * menu naar links + uit laten klappen/opruimen
 * titels voor staat van de kaart
 
