@@ -7,6 +7,7 @@
 
 * Title better visible/more attention to it
 * Data / population
+* don't select a country when clicking to drag
 
 * menu naar links + uit laten klappen/opruimen
 * titels voor staat van de kaart
