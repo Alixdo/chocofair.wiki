@@ -19,3 +19,7 @@ I also made two scaling functions: one that scales per quantile of the data and 
 ![](https://raw.githubusercontent.com/Alixdo/chocofair/master/Images/snapshot15janQuant.png)
 ![](https://raw.githubusercontent.com/Alixdo/chocofair/master/Images/snapshot15janFrac.png)
 I also made a python program to make JSON files out of csv files containing graph data, e.a. data in which each country is connected to each country in a way.
+
+### Tuesday January 27
+* Made a global variable to keep track of which country is selected, so that the user does not have to go back and forth between mondial and national data if he is interested in different datasets of the same country.
+* Fixed a bug in the data files ("Lao's Republic")
